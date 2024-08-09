@@ -2,7 +2,7 @@
 
 MISW 4301 Equipo Rabbits
 
-## [Manifiesto]
+## [Manifiesto](https://github.com/JulioCesarForero/MISW-4301-Aplicaciones-Nativas-en-la-Nube-Rabbits/wiki/Manifiesto)
 
 ## Integrantes del grupo (rabbits)
 
