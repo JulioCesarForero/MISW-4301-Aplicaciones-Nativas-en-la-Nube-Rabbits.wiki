@@ -1,6 +1,6 @@
 # MISW 4301 Aplicaciones Nativas en la Nube Rabbits!
 
-# MISW 4301 Equipo Rabbits
+MISW 4301 Equipo Rabbits
 
 ## [Manifiesto]
 
