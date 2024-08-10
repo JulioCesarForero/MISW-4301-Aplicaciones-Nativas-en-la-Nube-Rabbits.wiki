@@ -8,7 +8,7 @@ C. Tarjeta de presentación Integrantes del grupo (rabbits)
 |---|---|---|---|---|
 | Jorge Ivan Puyo  | ji.puyo@uniandes.edu.co  | JorgeIvanPuyo | | |
 | César Forero  | jc.foreroo1@uniandes.edu.co  | JulioCesarForero | | |
-| Cristhian Delgado  | cdelgado@uniandes.edu.co  | cristhiandp  | | |
+| Cristhian Delgado  | cdelgado@uniandes.edu.co  | cristhiandp  | Lider de frontend | IA, Desarrollo web, data, iot |
 | Fernando Copete  | jf.copete@uniandes.edu.co  | jfcopete  |  | |
 
 ## [Inception]
